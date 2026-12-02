@@ -104,3 +104,4 @@ footer { margin-top: 48px; color: var(--muted); font-size: .8rem; }
   .entry.paper { flex-direction: column; gap: 12px; }
   .entry.paper .thumb { flex-basis: auto; width: 100%; max-width: 360px; }
 }
+.venue { font: 500 .92em/1 -apple-system, system-ui, "Segoe UI", sans-serif; letter-spacing: .01em; }
