@@ -12,10 +12,10 @@
         if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
       } catch (_) {}
     </script>
-    <link rel="stylesheet" href="assets/css/palettes.css?v=8">
-    <link rel="stylesheet" href="assets/css/style.css?v=8">
-    <script src="assets/js/theme.js?v=8" defer></script>
-    <script src="assets/js/timeline.js?v=8" defer></script>
+    <link rel="stylesheet" href="assets/css/palettes.css?v=9">
+    <link rel="stylesheet" href="assets/css/style.css?v=9">
+    <script src="assets/js/theme.js?v=9" defer></script>
+    <script src="assets/js/timeline.js?v=9" defer></script>
   </head>
   <body>
     <main>
@@ -42,6 +42,7 @@
       <section aria-labelledby="news-heading">
         <h2 id="news-heading">Updates</h2>
         <ul class="news">
+          <li data-date="2026-12-03" data-type="paper"><span class="date">Dec 2026</span><span>ColSNAP was accepted at <strong>AAAI 2027</strong>.</span></li>
           <li data-date="2026-08-30" data-type="paper"><span class="date">Aug 2026</span><span>ColSNAP is out on <a href="https://arxiv.org/abs/2608.29951" target="_blank" rel="noopener">arXiv</a>.</span></li>
           <li data-date="2026-07-20" data-type="award"><span class="date">Jul 2026</span><span>Won the Best Poster award at IBM Research.</span></li>
           <li data-date="2026-05-15" data-type="position"><span class="date">May 2026</span><span>Joined IBM Research as a research intern.</span></li>
@@ -52,11 +53,14 @@
 
       <section aria-labelledby="publications-heading">
         <h2 id="publications-heading">Publications</h2>
-        <article class="entry">
-          <a href="https://arxiv.org/abs/2608.29951" target="_blank" rel="noopener">ColSNAP: Spatial Matryoshka Training for Multi-Granularity Visual Document Retrieval</a>
-          <p class="meta"><strong>Trishan Singha Roy</strong>, Arkadeep Acharya, Vishwajeet Kumar, Jaydeep Sen, Sachindra Joshi</p>
-          <p class="meta">Currently under submission</p>
-          <p class="meta"><a href="https://arxiv.org/abs/2608.29951" target="_blank" rel="noopener">Paper</a></p>
+        <article class="entry paper">
+          <a class="thumb" href="assets/img/colsnap.svg" target="_blank" rel="noopener" title="Open full figure"><img src="assets/img/colsnap.svg" alt="ColSNAP pipeline: a vision-language encoder produces patch embeddings that are spatially pooled into nested tiers (1024, 128, 16 and 1 patches), each scored against the query with MaxSim and trained jointly with a Spatial Matryoshka Loss." width="824" height="352"></a>
+          <div class="paper-body">
+            <a class="paper-title" href="https://arxiv.org/abs/2608.29951" target="_blank" rel="noopener">ColSNAP: Spatial Matryoshka Training for Multi-Granularity Visual Document Retrieval</a>
+            <p class="meta"><strong>Trishan Singha Roy</strong>, Arkadeep Acharya, Vishwajeet Kumar, Jaydeep Sen, Sachindra Joshi</p>
+            <p class="badges"><span class="pill">AAAI 2027</span></p>
+            <p class="meta"><a href="https://arxiv.org/abs/2608.29951" target="_blank" rel="noopener">Paper</a></p>
+          </div>
         </article>
       </section>
 
