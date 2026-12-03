@@ -64,16 +64,6 @@
   row.append(detail, controls);
   timeline.append(row);
 
-  const legend = document.createElement('div');
-  legend.className = 'timeline-legend';
-  for (const [type, label] of [['paper', 'Paper'], ['position', 'Position'], ['award', 'Award']]) {
-    const item = document.createElement('span');
-    item.className = `timeline-legend-item timeline-${type}`;
-    item.textContent = label;
-    legend.append(item);
-  }
-  timeline.append(legend);
-
   let active = events.length - 1;
   let fadeTimer;
   function show(index, animate = false) {
