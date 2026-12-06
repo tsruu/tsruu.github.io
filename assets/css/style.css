@@ -27,8 +27,8 @@ main { position: relative; max-width: 720px; margin: 0 auto; padding: 64px 20px;
 .theme-toggle[aria-checked="true"] .knob { transform: translateX(24px); }
 .theme-toggle[aria-checked="true"] .icon-sun { display: none; }
 .theme-toggle[aria-checked="true"] .icon-moon { display: block; }
-a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
-a:hover { color: var(--link-hover); }
+a { color: var(--link); text-decoration: none; text-underline-offset: 2px; overflow-wrap: anywhere; }
+a:hover { color: var(--link-hover); text-decoration: underline; }
 a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 h1, h2, .links, .meta, footer { font-family: -apple-system, system-ui, "Segoe UI", sans-serif; }
 h1 { margin: 0 0 8px; padding-right: 64px; font-size: 2.1rem; font-weight: 650; line-height: 1.25; }
