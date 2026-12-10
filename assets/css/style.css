@@ -49,7 +49,7 @@ h2 { margin: 0 0 20px; font-size: .95rem; font-weight: 600; letter-spacing: .06e
 .entry.paper .thumb img { display: block; width: 100%; height: auto; border-radius: 6px; transition: transform .15s ease; }
 .entry.paper .thumb:hover img { transform: translateY(-2px); }
 .paper-body { flex: 1; min-width: 0; }
-.paper-title { display: inline-block; line-height: 1.45; }
+.paper-title { display: inline; line-height: 1.45; }
 .badges { display: flex; flex-wrap: wrap; gap: 5px; margin: 6px 0 2px; }
 .pill {
   display: inline-block; padding: 1.5px 10px; margin-left: -10px; border-radius: 999px; white-space: nowrap;
